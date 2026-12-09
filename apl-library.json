@@ -1,20 +1,20 @@
 {
-  "name": "opack2",
-  "package": "opack2",
-  "version": "1.0.0",
-  "title": "مكتبة opack2 — مكتبة opack2 للغة APL للغة APL",
-  "description": "مكتبة opack2 للغة APL. كلمات عربية للغة APL تلف حزمة opack2.",
-  "entry": "opack2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "opack2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "opack2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-opack2"
+ "name": "opack2",
+ "package": "opack2",
+ "version": "1.0.0",
+ "title": "مكتبة opack2 للغة APL",
+ "description": "مكتبة opack2 للغة APL. كلمات عربية للغة APL تلف حزمة opack2.",
+ "entry": "opack2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "opack2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "opack2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-opack2"
 }
