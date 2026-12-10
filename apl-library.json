@@ -3,7 +3,7 @@
  "package": "opack2",
  "version": "1.0.0",
  "title": "مكتبة opack2 للغة APL",
- "description": "مكتبة opack2 للغة APL. كلمات عربية للغة APL تلف حزمة opack2.",
+ "description": "تحليل صيغة opack وكتابتها بأسماء عربية: الكائنات وأنواعها.",
  "entry": "opack2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
